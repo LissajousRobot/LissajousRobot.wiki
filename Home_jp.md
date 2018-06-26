@@ -1,5 +1,5 @@
 ## 言語
-- [JP - 日本語](hoge)
+- [JP - 日本語](https://github.com/LissajousRobot/LissajousRobot/wiki/Home_jp)
 - [ENG - English](https://github.com/LissajousRobot/LissajousRobot/wiki)
 
 ## ソースコード
